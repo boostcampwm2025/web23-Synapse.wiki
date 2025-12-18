@@ -1,26 +1,36 @@
-Git branch 전략이슈단위 별 작업자가 branch를 생성해서 작업이 완료되면 PR작성하여 승인이 되면 main branch에 merge
-feature/이슈번호-내맘대로 작성, 이슈번호-내맘대로 작성
+# Github 컨벤션
 
-branch:
-이슈 단위
-main[현재 배포중인 코드], develop[배포될 코드]
+## 1. Branch 전략
+이슈 단위별로 작업자가 branch를 생성해서 작업이 완료되면 PR을 작성하여 승인이 되면 main branch에 merge 합니다.
 
-커밋
-https://gitmoji.dev/
-feat: ~ #issue_number
-refactor:
-test:
-chore:
+* **Branch Naming:** `feature/이슈번호-내맘대로 작성`, `fix/이슈번호-설명`
+* **Branch Roles:**
+    * **이슈 단위 Branch:** 실제 작업이 이루어지는 곳
+    * **main:** 현재 배포 중인 코드 (최종적인 코드)
+    * **develop:** 배포될 코드 (코드가 합쳐지는 장소)
 
-commit -m ✅add 파일을 추가하였습니다. (#13,#16)
-새로운 아이템을 추가하였습니다.
-commit -m 📦️add React 패키지를 추가하였습니다.
+---
 
-커밋 양식:
-prompt
-```
-# Git Commit Message Template (Korean)
+## 2. Commit 컨벤션
 
+* **참고:** [gitmoji.dev](https://gitmoji.dev/) (깃모지는 자유)
+
+### 커밋 타입
+* `feat`: 새로운 기능 추가 (#issue_number)
+* `refactor`: 리팩토링
+* `test`: 테스트 코드
+* `chore`: 기타 작업
+* `fix`: 버그 수정
+* `style`: 스타일 수정
+* `docs`: 문서 수정
+* `setting`: 개발 환경 설정
+
+### 커밋 예시
+* `commit -m "✅add 파일을 추가하였습니다. (#13,#16)"`
+* `commit -m "📦️add React 패키지를 추가하였습니다."`
+
+### 커밋 메시지 템플릿
+```text
 <타입>: <요약> (#현재 작업하고 있는 $GIT_BRANCH_NAME에서 번호만) # 50자 이내, 명령형으로 작성
 
 # 한 줄 비우기
@@ -40,12 +50,12 @@ prompt
 # setting: 개발 환경 설정
 ```
 
+---
 
-이슈 템플릿
+## 3. Issue & PR 템플릿
 
-피쳐 탬플릿
-
-```
+### Feature 템플릿
+```markdown
 ## 어떤 기능인가요?
 
 > 추가하려는 기능에 대해 간결하게 설명해주세요
@@ -58,9 +68,9 @@ prompt
 
 ## 참고할만한 자료(선택)
 ```
-버그 탬플릿
 
-```
+### Bug 템플릿
+```markdown
 ## 어떤 버그인가요?
 
 > 어떤 버그인지 간결하게 설명해주세요
@@ -78,11 +88,8 @@ prompt
 ## 참고할만한 자료(선택)
 ```
 
-
-
-pr 템플릿
-
-```
+### PR 템플릿
+```markdown
 ## 연관된 이슈
 
 > - closes #{이슈번호}
@@ -101,11 +108,6 @@ pr 템플릿
 ### 주요 고민과 해결 과정(선택)
 
 ### 참고할만한 자료(선택) [스크린샷 포함]
-
- window manager 구현  >> window manager로 터미널을 실행시킬 수 있다. (FE,BE)
-
-feat(Typing): cache member object (FE,BE) → 너무 오픈소스 방식...
-
 
 ## ✨ PR 유형 -> 레이블 
 
@@ -149,15 +151,14 @@ feat(Typing): cache member object (FE,BE) → 너무 오픈소스 방식...
 ## 💬 리뷰어에게
 ```
 
+---
 
-Squash Merge 사용
+## 4. Merge & 배포 전략
 
+### Merge 전략
+* **Squash Merge** 사용
 
-배포는 어떻게 할까요? → 릴리즈 브랜치? 메인 브랜치? 디벨롭 브랜치? 
-
-릴리즈 없이, 메인과 디벨롭 나눈다
-
-메인에 안정적인 잘 돌아가는 것만 올린다? 
-
-main: 최종적인 코드 << 현재 배포중인 코드 [major]
-develop: 코드가 합쳐지는 장소 << 배포될 코드 [minro, patch]
+### 배포 전략 논의
+* **릴리즈 없이 Main과 Develop으로 운영**
+* **Main:** 최종적인 코드 (현재 배포 중인 코드, Major 버전 관리)
+* **Develop:** 코드가 합쳐지는 장소 (배포될 코드, Minor/Patch 버전 관리)
