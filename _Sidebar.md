@@ -24,6 +24,7 @@
 ### 회의록
 <details>
 <summary>2주차 회의록</summary>
+
 * [[회의록-2025-12-15-오전|2025_12_15_morning_meeting_summary]]
 
 * [[회의록-2025-12-15-오후|2025_12_15_afternoon_meeting_summary]]
