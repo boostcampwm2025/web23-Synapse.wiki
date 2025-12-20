@@ -23,7 +23,6 @@
 
 > 평가 모델이 수행할 평가 메트릭은 서비스 고도화에 따라 바뀔 수 있다.
 
-
 # 참고자료와 논문
 - **G-EVAL**  
   Yen-Ting Lin, et al., *G-EVAL: NLG Evaluation using GPT-4 with Better Human Alignment*, 2023.  
