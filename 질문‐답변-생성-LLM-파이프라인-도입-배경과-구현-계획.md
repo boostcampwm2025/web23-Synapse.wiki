@@ -24,8 +24,7 @@
 > 평가 모델이 수행할 평가 메트릭은 서비스 고도화에 따라 바뀔 수 있다.
 
 
-# 참고논문
-
+# 참고자료와 논문
 - **G-EVAL**  
   Yen-Ting Lin, et al., *G-EVAL: NLG Evaluation using GPT-4 with Better Human Alignment*, 2023.  
   https://arxiv.org/pdf/2303.16634
@@ -33,3 +32,7 @@
 - **LLM-EVAL**  
   Yen-Ting Lin & Yun-Nung Chen, *LLM-Eval: Unified Multi-Dimensional Automatic Evaluation for Open-Domain Conversations with Large Language Models*, 2023.  
   https://arxiv.org/pdf/2305.13711
+
+- **Amazon Bedrock 기반 리뷰 요약 (Amorepacific)**  
+  Amazon Web Services, *Use case: Review summarization with Amazon Bedrock*, 2024.  
+  https://aws.amazon.com/ko/blogs/tech/usecase-amorepacific-review-summarization-with-amazon-bedrock/
