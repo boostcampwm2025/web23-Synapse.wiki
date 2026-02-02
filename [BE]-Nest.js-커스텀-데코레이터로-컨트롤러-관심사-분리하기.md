@@ -62,7 +62,7 @@ export const GetUser = createParamDecorator(
     // 반복되는 로직
     const userId = req.user!.userId; 
 		
-		// ... 비즈니스 로직
+    // ... 비즈니스 로직
   }
 ```
 
@@ -77,7 +77,7 @@ export const GetUser = createParamDecorator(
 ```tsx
 @Get('me')
   async getMe(@GetUser() userId: string): Promise<UserInfoResponse> {
-    return await this.userService.getUserProfile(userId);
+    // ... 비즈니스 로직
   }
 ```
 
