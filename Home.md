@@ -47,7 +47,7 @@ Synapse(시냅스)는 단순한 질의응답을 넘어, **사용자의 이력서
 
 
 
-[그라운드 룰](https://github.com/boostcampwm2025/web23-boostcamp/wiki/그라운드룰) | [컨벤션](https://github.com/boostcampwm2025/web23-boostcamp/wiki/Github-컨벤션)
+[서비스 설계 상세](https://github.com/boostcampwm2025/web23-boostcamp/wiki/Planning_Document) | [그라운드 룰](https://github.com/boostcampwm2025/web23-boostcamp/wiki/그라운드룰) | [컨벤션](https://github.com/boostcampwm2025/web23-boostcamp/wiki/Github-컨벤션) | [서비스 아키텍처](https://github.com/boostcampwm2025/web23-boostcamp/wiki/system_architecture)
 
 ---
 
