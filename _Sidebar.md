@@ -9,6 +9,11 @@
 
 -------
 
+### 리뷰어 피드백
+* [[2025-12-23-리뷰어-피드백]]
+
+-------
+
 ### ADR문서
 <details>
 <summary>ADR문서</summary>
@@ -16,15 +21,24 @@
 * [[ADR-000-ADR-운영-규칙]]
 * [[ADR‐001-메인-서비스-메타프레임-워크-선택]]
 * [[ADR-002-repo-아키텍처-결정]]
+* [[ADR-003-백엔드-커스텀-로거-도입]]
+* [[ADR-004-CLOVA-Speech-STT-도입]]
+* [[ADR-005-질문-생성-프롬프트-및-검증]]
+* [[ADR-006-라이브-코딩-기술면접-기능-설계]]
 </details>
 
 -------
 
 ### 설계
+* [[서비스-기획서|Planning_Document]]
 * [[질문‐답변 생성 LLM 파이프라인 도입 배경과 구현 계획]]
 * [[추천 시스템 도입 배경과 구현 계획]]
 * [[시스템-아키텍처|system_architecture]]
 * [[테스트-전략|test_strategy]]
+* [[API-명세서|API_Specification]]
+* [[ERD|ERD]]
+* [[로깅-전략|logging_strategy]]
+
 
 -------
 
@@ -38,6 +52,61 @@
 - [[회의록-2025-12-17|2025_12_17_meeting_summary]]
 
 </details>
+
+<details>
+<summary>3주차 회의록</summary>
+
+- [[회의록-2026-01-06-오전|2026_01_06_morning_meeting_summary]]
+- [[회의록-2026-01-06-오후|2026_01_06_afternoon_meeting_summary]]
+- [[회의록-2026-01-07-오전|2026_01_07_morning_meeting_summary]]
+- [[회의록-2026-01-07-오후|2026_01_07_afternoon_meeting_summary]]
+- [[회의록-2026-01-08-오전|2026_01_08_morning_meeting_summary]]
+- [[회의록-2026-01-08-오후|2026_01_08_afternoon_meeting_summary]]
+
+</details>
+
+<details>
+<summary>4주차 회의록</summary>
+
+- [[회의록-2026-01-12|2026_01_12_meeting_summary]]
+- [[회의록-2026-01-13|2026_01_13_meeting_summary]]
+- [[회의록-2026-01-14|2026_01_14_meeting_summary]]
+- [[회의록-2026-01-15|2026_01_15_meeting_summary]]
+- [[회의록-2026-01-16|2026_01_16_meeting_summary]]
+
+</details>
+
+<details>
+<summary>5주차 회의록</summary>
+
+- [[회의록-2026-01-19|2026_01_19_meeting_summary]]
+- [[회의록-2026-01-20|2026_01_20_meeting_summary]]
+- [[회의록-2026-01-21|2026_01_21_meeting_summary]]
+- [[회의록-2026-01-22|2026_01_22_meeting_summary]]
+- [[회의록-2026-01-23|2026_01_23_meeting_summary]]
+
+</details>
+
+<details>
+<summary>6주차 회의록</summary>
+
+- [[회의록-2026-01-26|2026_01_26_meeting_summary]]
+- [[회의록-2026-01-27|2026_01_27_meeting_summary]]
+- [[회의록-2026-01-28|2026_01_28_meeting_summary]]
+- [[회의록-2026-01-29|2026_01_29_meeting_summary]]
+- [[회의록-2026-01-30|2026_01_30_meeting_summary]]
+
+</details>
+
+-------
+
+### 발표자료
+* [1주차 발표자료](https://www.figma.com/slides/RfLdOEEwcDcSWdWA7reowY/Web23-기획데모?node-id=5-1181&t=gEuKQCQVa7tFSQLO-0)
+* [2주차 발표자료](https://www.figma.com/slides/E3FADopS27nHmKJ7ExDKZy/Web23-프로토타입-데모?node-id=2090-167&p=f&t=S51OWF1toA0SAMDG-0)
+* [3주차 발표자료](https://www.figma.com/slides/wy4lRfn5F2evRbvlsmHv3V/web23-3주차-데모?node-id=7-280&t=9ukVa1hDaapttaFK-0)
+* [4주차 발표자료](https://www.figma.com/slides/LypTerZDFxLmDNTbeAk16a/Web23-개발2주차-데모?node-id=5-560&t=aET9bjQqMiKHkzfQ-0)
+* [5주차 발표자료](https://www.figma.com/slides/GZXsqXbR5rBiN6Xdy9Py2W/Web23-개발-데모?node-id=6040-4&p=f&t=AxcXoZfoZlYCzS0p-0)
+* [6주차 발표자료](https://www.figma.com/deck/pFhx1WjNkiROFAoVn5oPAQ/Web23-개발4주차-데모?node-id=5-560&t=8u23U4nwGDJK0FnW-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
 
 -------
 
