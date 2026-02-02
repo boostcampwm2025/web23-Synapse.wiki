@@ -1,13 +1,13 @@
 # Home
 
-# 🧠 Synapse; 기술 면접의 연결고리
+# Synapse: 기술 면접의 연결고리
 **개발자들의 이력서가 깊이 있는 통찰로 연결되는 곳, 시냅스**
 
-[팀 노션](https://www.notion.so/REQ-14902c524b0780289657de817457270e) | [피그마](https://www.figma.com/design/RcFu9MLQigDPZRrDW19Uic/Denamu---Design?node-id=0-1&t=VPrDe2tDn6A7a9ZP-1) | [그라운드 룰](https://github.com/boostcampwm2025/web23-boostcamp/wiki/그라운드룰) | [컨벤션](https://github.com/boostcampwm2025/web23-boostcamp/wiki/Github-컨벤션)
+[그라운드 룰](https://github.com/boostcampwm2025/web23-boostcamp/wiki/그라운드룰) | [컨벤션](https://github.com/boostcampwm2025/web23-boostcamp/wiki/Github-컨벤션)
 
 ---
 
-## 🎯 서비스 소개
+## 서비스 소개
 > **"기술 면접, 막막하지 않으신가요?"**
 
 Synapse(시냅스)는 단순한 질의응답을 넘어, **사용자의 이력서와 포트폴리오를 기반으로** AI 면접관이 날카로운 **꼬리 질문**을 던지는 모의 면접 시뮬레이션 서비스입니다.
@@ -15,12 +15,12 @@ Synapse(시냅스)는 단순한 질의응답을 넘어, **사용자의 이력서
 
 ---
 
-## 💪 기술적 도전 (Technical Challenges)
+## 기술적 도전 (Technical Challenges)
 
 > **Important**
 > 더 자세한 기술적 내용은 [시스템 아키텍처](https://github.com/boostcampwm2025/web23-boostcamp/wiki/system_architecture)에서 확인이 가능해요!
 
-### 🗣️ 페르소나 기반 AI 면접관
+### 페르소나 기반 AI 면접관
 > **Note**
 > 단순한 텍스트 생성이 아닌, 실제 면접관의 성향(꼼꼼함, 압박, 친절함 등)을 반영한 페르소나를 구현했어요.
 > **🗝️: Prompt Engineering, Context Management, TTS/STT**
@@ -28,7 +28,7 @@ Synapse(시냅스)는 단순한 질의응답을 넘어, **사용자의 이력서
 - **STT (Speech-to-Text)**: 사용자의 음성을 실시간으로 텍스트로 변환하여 자연스러운 대화 흐름을 만듭니다.
 - **Dynamic Prompting**: 이전 답변의 문맥을 유지하며, 깊이 있는 **꼬리 질문(Follow-up Question)**을 생성합니다.
 
-### 📄 개인화된 질문 생성 파이프라인
+### 개인화된 질문 생성 파이프라인
 > **Note**
 > 사용자가 업로드한 이력서와 포트폴리오를 분석하여, 해당 지원자에게만 해당되는 맞춤형 질문을 생성합니다.
 > **🗝️: PDF Parsing**
