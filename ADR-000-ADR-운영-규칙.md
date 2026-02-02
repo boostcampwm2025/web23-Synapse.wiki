@@ -21,7 +21,8 @@
 ### 1.3 상태(Status) 값 정의
 * **Proposed:** 제안됨 (아직 논의 중)
 * **Accepted:** 승인됨 (결정 완료, 실행)
-* **Deprecated:** 반대됨 (채택되지 않음)
+* **Rejected:** 반려됨 (제안되었으나 채택되지 않음)
+* **Deprecated:** 반대됨 (이전에는 유효했으나 더 이상 사용되지 않음)
 * **Superseded:** 대체됨 (새로운 ADR에 의해 효력을 잃음, 예: "Superseded by ADR-005")
 
 ### 1.4 작성 및 승인 프로세스
@@ -39,7 +40,7 @@
 ```markdown
 # ADR-{번호}: {제목}
 
-* Status: {Proposed | Accepted | Deprecated | Superseded}
+* Status: {Proposed | Accepted | Rejected | Deprecated | Superseded}
 * Date: YYYY-MM-DD
 * Deciders: {결정 참여자}
 * Context/Scope: {결정의 배경 및 범위}
@@ -86,10 +87,13 @@
 | 번호 | 제목 | 상태 | 날짜 |
 | :-- | :-- | :-- | :-- |
 | [[ADR-000-ADR-운영-규칙]] | ADR 운영 규칙 및 인덱스 | Accepted | 2025-12-17 |
-| [[ADR‐001-메인-서비스-메타프레임-워크-선택]] | 메인 서비스 메타프레임워크 선택 | Accepted | 2025-12-18 |
+| [[ADR-001-메인-서비스-메타프레임-워크-선택]] | 메인 서비스 메타프레임워크 선택 | Accepted | 2025-12-18 |
 | [[ADR-002-repo-아키텍처-결정]] | 레포지토리 아키텍처 결정 | Accepted | 2025-12-19 |
 | [[ADR-003-Vercel-Timeout-대응-및-API-처리-구조]] | Vercel Timeout 대응 및 API 처리 구조 | Accepted | 2026-01-11 |
 | [[ADR-004-CLOVA-Speech-STT-도입]] | CLOVA Speech 모델의 STT 도입 | Accepted | 2026-01-12 |
 | [[ADR-005-백엔드-커스텀-로거-도입]] | 백엔드 커스텀 로거 도입 | Accepted | 2026-01-13 |
 | [[ADR-006-질문-생성-프롬프트-및-검증]] | 질문 생성 프롬프트 및 검증 전략 | Accepted | 2026-01-13 |
 | [[ADR-007-라이브-코딩-기술면접-기능-설계]] | 라이브 코딩 기술면접 기능 설계 | Rejected | 2026-01-20 |
+| [[ADR-008-CI-E2E-테스트-전략-수립]] | CI E2E 테스트 전략 수립 | Accepted | 2026-01-26 |
+| [[ADR-009-Google-OAuth-로그인-시나리오-및-보안-설계]] | Google OAuth 로그인 시나리오 및 보안 설계 | Accepted | 2026-01-27 |
+| [[ADR-010-AI-인터뷰-종료-조건-및-흐름-제어]] | AI 인터뷰 종료 조건 및 흐름 제어 | Accepted | 2026-01-27 |
