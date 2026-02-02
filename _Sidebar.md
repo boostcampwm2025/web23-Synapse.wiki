@@ -16,8 +16,6 @@
 
 ### 설계
 * [[서비스-기획서|Planning_Document]]
-* [[질문‐답변 생성 LLM 파이프라인 도입 배경과 구현 계획]]
-* [[추천 시스템 도입 배경과 구현 계획]]
 * [[시스템-아키텍처|system_architecture]]
 * [[테스트-전략|test_strategy]]
 * [[API-명세서|API_Specification]]
@@ -33,13 +31,11 @@
 
 ### 기술적 도전 [Backend]
 
-
-
-
 -------
 
+### 트러블 슈팅
 
-
+-------
 ### ADR문서
 
 * [[ADR-000-ADR-운영-규칙]]
@@ -122,6 +118,3 @@
 * [6주차 발표자료](https://www.figma.com/deck/pFhx1WjNkiROFAoVn5oPAQ/Web23-개발4주차-데모?node-id=5-560&t=8u23U4nwGDJK0FnW-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
 
 -------
-
-### 데모
-* [[프로토타입-기능-명세]]
