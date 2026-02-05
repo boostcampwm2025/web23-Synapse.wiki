@@ -131,6 +131,8 @@ n8n을 사용한 회의 요약은 단순한 발언 요약이 아니라 팀원 �
 
 최종적으로 n8n 호스팅은 ‘셀프 호스팅으로 진행되며 개발자의 개인 컴퓨터로 실행하고 터널링하여 사용하는 방식’으로 결정했어요. 터널링은 `ngrok` 을 활용해 무료로 할 수 있어 n8n 워크 플로우 동작의 모든 비용은 무료로 사용할 수 있어요.
 
+<br>
+
 ---
 
 ## 결과
@@ -139,8 +141,11 @@ n8n을 사용한 회의 요약은 단순한 발언 요약이 아니라 팀원 �
 
 회의가 끝난 직후 모두가 같은 요약을 보면서 내용을 공유할 수 있었고, 회의 이후의 커뮤니케이션 비용도 줄었어요. 결과적으로 팀 전체의 **생산성을 높일** 수 있었어요.
 
-<img width="1507" height="512" alt="image" src="https://github.com/user-attachments/assets/8bf4b2d2-e2cb-4ebe-8cba-98dee522c03b" />
+<br>
 
+<img width="1339" height="569" alt="image" src="https://github.com/user-attachments/assets/7312b64c-32c6-4b3f-8c62-031b0f511767" />
+
+<br>
 
 # 아쉬운점
 
