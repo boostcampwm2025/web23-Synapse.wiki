@@ -215,7 +215,7 @@ function filterLowQualitySentences(text: string): string {
 
 사용자가 "어느 부분이 OCR로 읽혔는지" 모르면 오탈자를 검수하기가 힘든 문제가 있었습니다. 따라서 이를 해결하기 위해 OCR이 사용된 페이지를 화면에 표시하도록 했고, 사용자가 검증을 놓치지 않고 쉽게 진행할 수 있는 기능들을 추가했씁니다.
 
-<img width="1417" height="739" alt="image" src="https://github.com/user-attachments/assets/225af746-bebf-4246-86ac-585637cff16f" />
+![PDF 추출기능](https://github.com/user-attachments/assets/1aadd90a-a6d1-42c6-b486-3666d0e1857d)
 
 - **출처 마킹**: OCR로 추출된 텍스트 상단에 [📄 페이지 n - OCR 추출] 라는 마커를 삽입하여, 어느 페이지에서 추출된 텍스트인지 확인이 쉽게 하였습니다.
 - **페이지 네비게이션**: 상단 알림창에 OCR 페이지 버튼을 배치, 클릭 시 해당 텍스트 위치로 즉시 포커스 이동 하도록 구현하여 검수 편의성을 높였습니다.
